@@ -1,0 +1,33 @@
+# Dependencies & build outputs
+node_modules/
+build/
+dist/
+coverage/
+target/
+server.js
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+!aeroguard/.env.example
+
+# Logs & local database files
+*.log
+*.db
+*.sqlite
+*.sqlite3
+aeroguard-data/
+
+# IDE & OS temporary files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+*.bak

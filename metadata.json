@@ -1,0 +1,6 @@
+{
+  "name": "AeroGuard",
+  "description": "Air Quality Monitoring, Analytics and Pollution Alert System — Interactive Visual Prototype & JavaFX/MySQL OOP Project",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
